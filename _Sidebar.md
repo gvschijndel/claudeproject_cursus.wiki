@@ -2,3 +2,4 @@
 - [User Story Map Claude Quiz](User-Story-Map-Claude-Quiz)
   - [Spec 001: Quiz-kern](Spec-001-Quiz-kern)
   - [Spec 002: Eindscore en voortgang](Spec-002-Eindscore-en-voortgang)
+  - [Spec 003: Niveaus](Spec-003-Niveaus)
