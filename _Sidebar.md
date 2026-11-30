@@ -3,3 +3,4 @@
   - [Spec 001: Quiz-kern](Spec-001-Quiz-kern)
   - [Spec 002: Eindscore en voortgang](Spec-002-Eindscore-en-voortgang)
   - [Spec 003: Niveaus](Spec-003-Niveaus)
+  - [Spec 004: Resultaten bewaren](Spec-004-Resultaten-bewaren)
