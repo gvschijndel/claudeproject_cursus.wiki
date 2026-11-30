@@ -9,21 +9,21 @@ Een cursist (de gebruiker zelf) die met Claude werkt en wil checken of de stof i
 ## Story Map
 
 ### Een quiz doen
-| #   | Story                                                                                                    |
-| --- | -------------------------------------------------------------------------------------------------------- |
-| 001 | Als cursist kies ik een onderwerp, zodat ik gericht een quiz start over de stof die ik wil testen.        |
-| 002 | Als cursist beantwoord ik meerkeuzevragen één voor één, zodat ik mijn kennis kan testen.                  |
-| 003 | Als cursist zie ik direct of mijn antwoord goed is, met een korte uitleg, zodat ik er meteen van leer.    |
-| 004 | Als cursist start ik een quiz met vragen uit alle onderwerpen door elkaar, zodat ik mijn totale kennis test. |
-| 005 | Als cursist zie ik een streak van opeenvolgende goede antwoorden, zodat de quiz spannend en motiverend blijft. |
+| #   | Story | Spec |
+| --- | -------------------------------------------------------------------------------------------------------- | --- |
+| 001 | Als cursist kies ik een onderwerp, zodat ik gericht een quiz start over de stof die ik wil testen. | [Spec 001](Spec-001-Quiz-kern) |
+| 002 | Als cursist beantwoord ik meerkeuzevragen één voor één, zodat ik mijn kennis kan testen. | [Spec 001](Spec-001-Quiz-kern) |
+| 003 | Als cursist zie ik direct of mijn antwoord goed is, met een korte uitleg, zodat ik er meteen van leer. | [Spec 001](Spec-001-Quiz-kern) |
+| 004 | Als cursist start ik een quiz met vragen uit alle onderwerpen door elkaar, zodat ik mijn totale kennis test. | nog geen spec |
+| 005 | Als cursist zie ik een streak van opeenvolgende goede antwoorden, zodat de quiz spannend en motiverend blijft. | nog geen spec |
 
 ### Resultaten bekijken
-| #   | Story                                                                                                       |
-| --- | ----------------------------------------------------------------------------------------------------------- |
-| 006 | Als cursist zie ik na afloop mijn eindscore en welke vragen fout waren, zodat ik weet hoe ik het deed.       |
-| 007 | Als cursist zie ik mijn voortgang per onderwerp, zodat ik mijn zwakke plekken kan vinden.                   |
+| #   | Story | Spec |
+| --- | ----------------------------------------------------------------------------------------------------------- | --- |
+| 006 | Als cursist zie ik na afloop mijn eindscore en welke vragen fout waren, zodat ik weet hoe ik het deed. | [Spec 002](Spec-002-Eindscore-en-voortgang) |
+| 007 | Als cursist zie ik mijn voortgang per onderwerp, zodat ik mijn zwakke plekken kan vinden. | [Spec 002](Spec-002-Eindscore-en-voortgang) |
 
 ### Gericht oefenen
-| #   | Story                                                                                                        |
-| --- | ------------------------------------------------------------------------------------------------------------ |
-| 008 | Als cursist oefen ik alleen de vragen die ik fout had, tot ze goed gaan, zodat de stof echt blijft hangen.    |
+| #   | Story | Spec |
+| --- | ------------------------------------------------------------------------------------------------------------ | --- |
+| 008 | Als cursist oefen ik alleen de vragen die ik fout had, tot ze goed gaan, zodat de stof echt blijft hangen. | nog geen spec |
