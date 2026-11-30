@@ -1,4 +1,4 @@
 - [Home](Home)
-- [User Story Map](User-Story-Map)
+- [User Story Map Claude Quiz](User-Story-Map-Claude-Quiz)
   - [Spec 001: Quiz-kern](Spec-001-Quiz-kern)
   - [Spec 002: Eindscore en voortgang](Spec-002-Eindscore-en-voortgang)
